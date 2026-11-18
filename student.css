@@ -1,0 +1,162 @@
+/* ============================================================================
+   student.css — styles for the Rightway "Journey Window" (student.js).
+   Themeable via --rwj-* tokens. z-index 30: below nav (60+) and drawer (55).
+   ========================================================================== */
+.rwj {
+  --rwj-navy: 16, 29, 53;           /* #101D35 as rgb triplet */
+  --rwj-ivory: 250, 249, 245;       /* #FAF9F5 */
+  --rwj-gold: #C8A45D;
+  --rwj-emerald: #176B50;
+  --rwj-z: 30;
+  --rwj-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --rwj-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+.rwj-shell {
+  --rwj-chrome: 0;
+  position: fixed;
+  left: 0; bottom: 0;
+  width: 100vw; height: 34vh;
+  z-index: var(--rwj-z);
+  pointer-events: none;
+  contain: layout style;
+  border-radius: 0;
+  background: rgba(var(--rwj-navy), calc(0.82 * var(--rwj-chrome)));
+  box-shadow:
+    0 0 0 1px rgba(var(--rwj-ivory), calc(0.16 * var(--rwj-chrome))),
+    0 18px 40px -12px rgba(5, 10, 22, calc(0.55 * var(--rwj-chrome))),
+    0 4px 12px rgba(5, 10, 22, calc(0.25 * var(--rwj-chrome)));
+}
+.rwj[data-mode="dock"] .rwj-shell,
+.rwj[data-mode="pill"] .rwj-shell {
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  backdrop-filter: blur(10px) saturate(1.2);
+}
+.rwj-stage {
+  position: absolute; inset: 0;
+  border-radius: inherit;
+  overflow: visible;
+}
+.rwj[data-mode="dock"] .rwj-stage,
+.rwj[data-mode="pill"] .rwj-stage { overflow: hidden; }
+.rwj-svg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  display: block;
+  overflow: visible;
+}
+.rwj[data-mode="dock"] .rwj-svg,
+.rwj[data-mode="pill"] .rwj-svg { overflow: hidden; }
+
+/* glass tint over the scene so the card reads as navy glass */
+.rwj-stage::after {
+  content: "";
+  position: absolute; inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(var(--rwj-navy), 0.22) 0%, rgba(var(--rwj-navy), 0.0) 26%),
+    linear-gradient(0deg, rgba(var(--rwj-navy), 0.34) 0%, rgba(var(--rwj-navy), 0) 24%);
+  opacity: var(--rwj-chrome);
+}
+.rwj[data-mode="pill"] .rwj-stage::after { opacity: 0.15; }
+
+/* caption: class + scene */
+.rwj-cap {
+  position: absolute; z-index: 2;
+  left: 12px; top: -13px; max-width: calc(100% - 56px);
+  display: inline-flex; align-items: baseline; gap: 8px;
+  padding: 3px 11px 4px;
+  border-radius: 999px;
+  background: rgba(var(--rwj-navy), 0.94);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 0 1px rgba(var(--rwj-ivory), 0.18), 0 4px 10px -4px rgba(5, 10, 22, 0.5);
+  font-family: var(--rwj-font);
+  color: rgb(var(--rwj-ivory));
+  white-space: nowrap; flex-wrap: wrap; overflow: visible;   /* never clips (WCAG 1.4.12 text spacing) */
+  opacity: var(--rwj-chrome);
+  transition: opacity 0.3s ease;
+  text-shadow: 0 1px 2px rgba(5, 10, 22, 0.35);
+}
+.rwj-cls {
+  font-family: var(--rwj-serif);
+  font-size: 1.125rem; font-weight: 700; letter-spacing: 0.01em;
+  color: #F1DDA9;
+  display: inline-block;
+}
+.rwj-cls.is-pulse { animation: rwj-pulse 0.6s cubic-bezier(.2,.9,.3,1.3); }
+.rwj-scene {
+  font-size: 0.875rem; font-weight: 600; letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: rgba(var(--rwj-ivory), 0.86);
+}
+.rwj[data-mode="band"] .rwj-cap,
+.rwj[data-mode="pill"] .rwj-cap { opacity: 0; }
+
+/* pill badge (class numeral) */
+.rwj-badge {
+  position: absolute; z-index: 2;
+  right: -2px; bottom: -2px;
+  min-width: 26px; height: 26px; padding: 0 6px;
+  border-radius: 13px;
+  background: var(--rwj-gold); color: #101D35;
+  font: 700 0.875rem/26px var(--rwj-font); text-align: center;
+  box-shadow: 0 0 0 2px rgb(var(--rwj-navy));
+  opacity: 0; transform: scale(0.6);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.rwj[data-mode="pill"] .rwj-badge { opacity: 1; transform: none; }
+.rwj[data-mode="pill"] .rwj-stage { overflow: visible; }
+.rwj[data-mode="pill"] .rwj-svg { border-radius: 50%; clip-path: circle(50%); }
+
+/* collapse / expand button */
+.rwj-toggle {
+  position: absolute; z-index: 3;
+  top: 8px; right: 8px;
+  width: 36px; height: 36px;
+  display: grid; place-items: center;
+  padding: 0; margin: 0;
+  border: 1px solid rgba(var(--rwj-ivory), 0.22);
+  border-radius: 50%;
+  background: rgba(var(--rwj-navy), 0.66);
+  color: rgb(var(--rwj-ivory));
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background 0.2s ease, transform 0.2s ease, opacity 0.3s ease;
+}
+.rwj-toggle svg { width: 15px; height: 15px; }
+.rwj-toggle:hover { background: rgba(var(--rwj-navy), 0.92); }
+.rwj-toggle:focus-visible { outline: 2px solid var(--rwj-gold); outline-offset: 2px; }
+.rwj[data-mode="band"] .rwj-toggle { opacity: 0; visibility: hidden; pointer-events: none; }
+/* collapsed: the whole avatar pill is the (expand) button */
+.rwj[data-mode="pill"] .rwj-toggle {
+  inset: 0; top: 0; right: 0; width: 100%; height: 100%;
+  background: transparent; border-color: rgba(var(--rwj-ivory), 0.3);
+}
+.rwj[data-mode="pill"] .rwj-toggle svg { opacity: 0; }
+
+@media (max-width: 639.98px) {
+  .rwj-cap { left: 8px; top: -11px; max-width: calc(100% - 44px); gap: 6px; padding: 1px 8px 2px; }
+  .rwj-cls { font-size: 0.9375rem; }
+  .rwj-scene { font-size: 0.875rem; letter-spacing: 0.02em; }
+  .rwj-toggle { top: 6px; right: 6px; width: 32px; height: 32px; }
+  .rwj-toggle svg { width: 13px; height: 13px; }
+}
+
+/* idle life — runs on the compositor so the JS loop can sleep */
+.rwj-breath { animation: rwj-breathe 3.6s ease-in-out infinite; }
+.rwj-eye { animation: rwj-blink 4.7s infinite; }
+.rwj-flag .rwj-pennant { fill: var(--rwj-emerald); transition: fill 0.5s ease; }
+.rwj-flag.is-passed .rwj-pennant { fill: var(--rwj-gold); }
+
+@keyframes rwj-breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.012, 1.022); } }
+@keyframes rwj-blink { 0%, 93%, 100% { transform: scaleY(1); } 95.5% { transform: scaleY(0.08); } }
+@keyframes rwj-pulse { 0% { transform: scale(1); } 40% { transform: scale(1.18); color: #fff; } 100% { transform: scale(1); } }
+
+/* calm + reduced motion: static pose, no idle life */
+.rwj.is-calm .rwj-breath, .rwj.is-calm .rwj-eye, .rwj.is-calm .rwj-cls.is-pulse { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .rwj-breath, .rwj-eye, .rwj-cls.is-pulse { animation: none; }
+  .rwj-toggle, .rwj-cap, .rwj-badge { transition: none; }
+}
+@media print { .rwj { display: none; } }

@@ -1,0 +1,10 @@
+﻿# development scratch: backups, QA runs, ~3,400 screenshots (~1 GB)
+/lab
+# dependencies / build output
+/node_modules
+/.next
+/dist
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log

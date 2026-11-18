@@ -1,0 +1,511 @@
+{
+  "hero": {
+    "eyebrow": "Avaniyapuram, Madurai · LKG to Class X",
+    "headline": "Every morning, a right beginning.",
+    "subline": "Rightway Matriculation School blends a strong State Board curriculum with Islamic values and caring teachers, so children grow sharp in mind and gentle in character.",
+    "primaryCta": "Book a campus visit",
+    "secondaryCta": "Walk through a school day"
+  },
+
+  "about": {
+    "headline": "A neighbourhood school with a big heart.",
+    "story": [
+      "Rightway began in 2011 with three classrooms, twenty-six children and one promise: teach well, and raise good people. Families in Avaniyapuram trusted us with their little ones, and we grew one class at a time.",
+      "Today Rightway Matriculation School, managed by Alhidhaya Educational Trust, welcomes more than 300 students from LKG to Class X. Our classrooms are modern, our teachers know every child by name, and our day still begins with gratitude."
+    ],
+    "established": 2011,
+    "milestones": [
+      { "year": "2011", "title": "First bell", "text": "Alhidhaya Educational Trust opens Rightway with LKG to Class II and 26 students." },
+      { "year": "2012", "title": "Primary block & library", "text": "A new two-floor block adds Classes III to V and our first reading library." },
+      { "year": "2016", "title": "Matriculation up to Class X", "text": "Rightway extends to the secondary stage and opens a fully equipped science lab." },
+      { "year": "2020", "title": "First SSLC batch", "text": "Our first Class X students sit the State Board exam and all of them pass." },
+      { "year": "2025", "title": "National stage", "text": "Students win medals at National Wushu and National Grappling, and the new computer lab opens." }
+    ],
+    "highlights": [
+      { "value": "300+", "label": "Students from LKG to Class X" },
+      { "value": "50+", "label": "Teachers and staff" },
+      { "value": "LKG–X", "label": "Tamil Nadu Matriculation stream" },
+      { "value": "25", "label": "Maximum children per class" },
+      { "value": "6", "label": "Sports and arts clubs every week" },
+      { "value": "100%", "label": "SSLC pass result, 2026" }
+    ]
+  },
+
+  "principal": {
+    "name": "Mrs. J. Fathima Nasreen, M.A., M.Ed.",
+    "title": "Principal, Rightway Matriculation School",
+    "message": [
+      "Assalamu alaikum and vanakkam. When parents walk through our gate, they are trusting us with the most precious part of their lives. We never forget that.",
+      "At Rightway, good marks matter, and so does good manners. We want every child to read with joy, ask bold questions, play hard and speak kindly. Our teachers work closely with families, so no child is ever just a roll number.",
+      "Come and spend a morning with us. Watch an assembly, sit in a class, meet our teachers. I think you will feel what makes this school a second home."
+    ],
+    "signoff": "With warm regards, Fathima Nasreen"
+  },
+
+  "academics": {
+    "headline": "Four stages, one steady climb.",
+    "intro": "We follow the Tamil Nadu State Board Matriculation syllabus in English medium, with Tamil taught from LKG and Arabic and Islamic Studies woven into the week. Each stage builds on the last, at a pace that fits the child.",
+    "stages": [
+      {
+        "key": "kindergarten",
+        "name": "Kindergarten",
+        "classes": "LKG – UKG",
+        "ages": "3½ – 5½ years",
+        "focus": "Learning through play, stories and songs. Children build early reading, counting and confidence in a warm, safe classroom.",
+        "subjects": ["English phonics", "Tamil letters (உயிர், மெய்)", "Numbers", "Environmental awareness", "Arabic alphabet & daily duas", "Rhymes, art & movement"],
+        "highlights": [
+          "Activity corners for sand, blocks and pretend play",
+          "Two teachers in every kindergarten class",
+          "Weekly 'Show & Tell' to build speaking confidence"
+        ],
+        "quote": "My daughter now reads shop boards in English and Tamil on the way home. — LKG parent"
+      },
+      {
+        "key": "primary",
+        "name": "Primary",
+        "classes": "Class I – V",
+        "ages": "6 – 10 years",
+        "focus": "Strong basics in language and maths, curious science, and daily habits of reading, neat work and good manners.",
+        "subjects": ["English", "Tamil", "Mathematics", "Science", "Social Science", "Islamic Studies / Moral Values", "Arabic", "Computer basics"],
+        "highlights": [
+          "Daily 20-minute reading hour with graded library books",
+          "Maths lab with hands-on kits from Class I",
+          "Monthly class assemblies led by students"
+        ],
+        "quote": "We learn tables with songs and Silambam counts. It's fun! — Class III student"
+      },
+      {
+        "key": "middle",
+        "name": "Middle School",
+        "classes": "Class VI – VIII",
+        "ages": "11 – 13 years",
+        "focus": "Deeper subject learning, lab work and projects. Students learn to plan, present and take ownership of their studies.",
+        "subjects": ["English", "Tamil", "Mathematics", "Science (with lab practicals)", "Social Science", "Islamic Studies / Moral Values", "Arabic", "Computer Science"],
+        "highlights": [
+          "Weekly science lab practicals for every section",
+          "Term projects presented to parents",
+          "Coding with Scratch and basic Python"
+        ],
+        "quote": "Building a water filter for the science expo taught me more than any chapter. — Class VIII student"
+      },
+      {
+        "key": "secondary",
+        "name": "Secondary",
+        "classes": "Class IX – X",
+        "ages": "14 – 15 years",
+        "focus": "Focused preparation for the Tamil Nadu SSLC Board exam, with study skills, mentoring and calm, steady guidance.",
+        "subjects": ["English", "Tamil", "Mathematics", "Science", "Social Science", "Islamic Studies / Moral Values", "Computer Science"],
+        "highlights": [
+          "Weekly unit tests with personal feedback",
+          "One teacher-mentor for every 10 students",
+          "Career talks with alumni and local professionals"
+        ],
+        "quote": "Our teachers stayed back to clear every doubt before the board exam. — SSLC 2026 student"
+      }
+    ]
+  },
+
+  "day": {
+    "headline": "A Day at Rightway",
+    "intro": "From the first greeting at the gate to a safe hand-over at dismissal, every hour has a purpose. Here is what a Tuesday looks like.",
+    "timeline": [
+      { "time": "8:50 AM", "title": "Greeted at the gate", "text": "Teachers welcome every child by name. Bags go to class, water bottles get filled.", "icon": "gate" },
+      { "time": "9:00 AM", "title": "Morning assembly", "text": "Quran recitation, Tamil Thai Vazhthu, a Thirukkural of the day and the news read by students.", "icon": "assembly" },
+      { "time": "9:25 AM", "title": "Core lessons", "text": "English, Maths and Science while minds are fresh. Short, focused periods with lots of questions.", "icon": "book" },
+      { "time": "10:55 AM", "title": "Snack break", "text": "Fruit, sundal or a home snack. Ten minutes to stretch, chat and refill.", "icon": "apple" },
+      { "time": "11:10 AM", "title": "Labs & languages", "text": "Science practicals, computer lab and Tamil lessons rotate through the week.", "icon": "flask" },
+      { "time": "12:40 PM", "title": "Lunch & prayer", "text": "Lunch together in class with teachers. Students who pray join Zuhr in the prayer hall.", "icon": "lunch" },
+      { "time": "1:30 PM", "title": "Afternoon lessons", "text": "Social Science, Arabic and Islamic Studies or Moral Values, with activity-based learning.", "icon": "globe" },
+      { "time": "3:20 PM", "title": "Clubs & sports", "text": "Silambam, Karate, Gymnastics, Arts, Badminton and Volleyball. Every child picks a club.", "icon": "medal" },
+      { "time": "4:10 PM", "title": "Safe home", "text": "Class-wise dismissal. Bus children are escorted; parents collect younger ones at the gate.", "icon": "bus" }
+    ]
+  },
+
+  "values": {
+    "headline": "Values they carry home.",
+    "intro": "Faith and good character are not a separate subject here. They show up in how children greet, share, listen and keep their word, every single day.",
+    "pillars": [
+      { "name": "Discipline", "text": "On time, in uniform, ready to learn. Small daily habits that grow into self-control and focus." },
+      { "name": "Compassion", "text": "Kindness to classmates, care for elders and help for those in need, of every faith and background." },
+      { "name": "Responsibility", "text": "Children look after their class, their books and each other. Every student holds a class duty each term." },
+      { "name": "Integrity", "text": "Honest work, honest words. We teach children to do right even when no one is watching." }
+    ],
+    "practices": [
+      "Each day starts with a short du'a and a Thirukkural couplet explained in simple words.",
+      "Rotating class duties: plant care, library monitor, line leader and lunch helper.",
+      "A Friday sadaqah box. Students vote each month on the family or cause it supports.",
+      "A 'Kind Hands' board where teachers and classmates pin notes about good deeds they noticed."
+    ]
+  },
+
+  "facilities": {
+    "headline": "The Peak: where energy finds direction.",
+    "intro": "Every afternoon our courtyard turns into a training ground. Trained coaches guide children in martial arts, sport and art, from first steps to national podiums.",
+    "zones": [
+      {
+        "key": "silambam",
+        "title": "Silambam",
+        "text": "Tamil Nadu's own stick art builds rhythm, balance and respect. Beginners learn footwork first, then the staff.",
+        "schedule": "Mon & Wed · 3:20 PM",
+        "coach": "Master R. Murugesan, Silambam Aasan (20 years)",
+        "stat": "64 students training"
+      },
+      {
+        "key": "karate",
+        "title": "Karate",
+        "text": "Belt-graded training in focus, self-defence and calm confidence. Gradings are held twice a year on campus.",
+        "schedule": "Tue & Thu · 3:20 PM",
+        "coach": "Sensei S. Imran Khan, 3rd Dan Black Belt",
+        "stat": "18 black-belt candidates"
+      },
+      {
+        "key": "gymnastics",
+        "title": "Gymnastics",
+        "text": "Mats, beams and patient coaching. Children gain flexibility and strength, safely and step by step.",
+        "schedule": "Mon & Fri · 3:20 PM",
+        "coach": "Ms. K. Priya Dharshini, NIS-certified Coach",
+        "stat": "Ages 6 and up"
+      },
+      {
+        "key": "arts",
+        "title": "Arts",
+        "text": "Drawing, Arabic calligraphy, kolam design and clay work. Student art fills our corridors every term.",
+        "schedule": "Wed & Fri · 3:20 PM",
+        "coach": "Mr. A. Sadiq Ali, Art & Calligraphy Teacher",
+        "stat": "120+ works in the annual show"
+      },
+      {
+        "key": "badminton",
+        "title": "Badminton",
+        "text": "Two marked courts and coached drills for footwork, serves and match play.",
+        "schedule": "Tue & Thu · 3:20 PM",
+        "coach": "Mr. P. Vignesh, Physical Education Teacher",
+        "stat": "District quarter-finalists 2026"
+      },
+      {
+        "key": "volleyball",
+        "title": "Volleyball",
+        "text": "Teamwork in its purest form. Separate boys' and girls' squads train for zonal tournaments.",
+        "schedule": "Wed & Sat · 3:20 PM",
+        "coach": "Mr. M. Abdul Rahman, Physical Director",
+        "stat": "Zonal runners-up 2025"
+      }
+    ],
+    "campus": [
+      { "key": "library", "title": "Reading library", "text": "Over 4,000 books in English, Tamil and Arabic, with a cosy corner for little readers." },
+      { "key": "science-lab", "title": "Science lab", "text": "Separate physics, chemistry and biology benches, with weekly practicals from Class VI." },
+      { "key": "computer-lab", "title": "Computer lab", "text": "30 networked computers, a smart board and filtered internet for safe learning." },
+      { "key": "transport", "title": "School transport", "text": "GPS-tracked buses covering Avaniyapuram and nearby areas, each with a female attendant." },
+      { "key": "safety", "title": "Safe campus", "text": "CCTV in corridors and entry points, a staffed gate and visitor log, and fire drills each term." },
+      { "key": "health", "title": "Health room", "text": "A first-aid room with a trained staff nurse, and a doctor's health check-up twice a year." }
+    ]
+  },
+
+  "achievements": {
+    "headline": "Proud moments, earned together.",
+    "intro": "From national mats to science tables, our students keep raising the bar. Each win is shared by the coaches, teachers and families behind it.",
+    "stats": [
+      { "value": "12", "label": "National-level medals" },
+      { "value": "38", "label": "State-level podiums" },
+      { "value": "3", "label": "Science expo awards" },
+      { "value": "100%", "label": "SSLC pass, 2026" }
+    ],
+    "items": [
+      {
+        "category": "Sports",
+        "title": "Gold, National Wushu Championship",
+        "level": "National",
+        "year": "2026",
+        "student": "Mohamed Aslam, Class IX",
+        "detail": "Won gold in the Sanda under-45 kg category, defeating the defending champion in the final.",
+        "image": "wushu"
+      },
+      {
+        "category": "Sports",
+        "title": "Silver, National Grappling Championship",
+        "level": "National",
+        "year": "2026",
+        "student": "Ayesha Siddiqa, Class VIII",
+        "detail": "Rightway's first girl to reach a national grappling final, in the under-40 kg division.",
+        "image": "grappling"
+      },
+      {
+        "category": "Academics",
+        "title": "First Prize, District Science Exhibition",
+        "level": "District",
+        "year": "2026",
+        "student": "Karthik S. & Rifaya Banu, Class VII",
+        "detail": "Their low-cost water filter made from sand, charcoal and coconut husk impressed the judges.",
+        "image": "science-fair"
+      },
+      {
+        "category": "Sports",
+        "title": "Bronze, National Wushu Championship",
+        "level": "National",
+        "year": "2025",
+        "student": "Sheikh Dawood, Class X",
+        "detail": "Bronze in Taolu (forms), after two years of daily training with our coaches.",
+        "image": "wushu"
+      },
+      {
+        "category": "Sports",
+        "title": "Gold, State Grappling Meet",
+        "level": "State",
+        "year": "2025",
+        "student": "Haneef Rahman, Class IX",
+        "detail": "Won all four bouts to take gold and qualify for the national championship.",
+        "image": "grappling"
+      },
+      {
+        "category": "Academics",
+        "title": "Best Model, State Science Exhibition",
+        "level": "State",
+        "year": "2025",
+        "student": "Zainab Fathima, Class IX",
+        "detail": "A solar-powered drip irrigation model designed for small farms around Madurai.",
+        "image": "science-fair"
+      },
+      {
+        "category": "Sports",
+        "title": "Overall Champions, Silambam Open",
+        "level": "District",
+        "year": "2026",
+        "student": "Silambam Team (14 students)",
+        "detail": "Our team won 9 medals across age groups to lift the overall trophy.",
+        "image": "trophy"
+      },
+      {
+        "category": "Arts",
+        "title": "First Place, Arabic Calligraphy Contest",
+        "level": "State",
+        "year": "2026",
+        "student": "Nasreen Banu, Class VIII",
+        "detail": "Her calligraphy of Surah Al-Fatiha was chosen from over 200 entries.",
+        "image": "trophy"
+      },
+      {
+        "category": "Academics",
+        "title": "District Topper in Mathematics, SSLC",
+        "level": "District",
+        "year": "2026",
+        "student": "Divya Lakshmi, Class X (2026 batch)",
+        "detail": "Scored a perfect 100 in Mathematics and 487 out of 500 overall.",
+        "image": "trophy"
+      },
+      {
+        "category": "Sports",
+        "title": "Runners-up, Zonal Volleyball (Girls)",
+        "level": "District",
+        "year": "2025",
+        "student": "Girls' Volleyball Team",
+        "detail": "Reached the zonal final in their first season as a full squad.",
+        "image": "sports-day"
+      }
+    ]
+  },
+
+  "voices": {
+    "testimonials": [
+      {
+        "quote": "My son was very shy in LKG. Now he leads the class prayer and speaks on stage. The teachers gave him that confidence.",
+        "name": "Sameera Banu",
+        "relation": "Parent of a Class III student",
+        "years": "6 years with Rightway"
+      },
+      {
+        "quote": "I wanted good academics and good values in one place. Here my children learn both, and they are happy to go to school every day.",
+        "name": "Abdul Kareem",
+        "relation": "Parent of Class V and Class VIII students",
+        "years": "8 years with Rightway"
+      },
+      {
+        "quote": "We are not Muslim, but my daughter has never felt different. She learns Moral Values, loves Silambam and has friends from every home.",
+        "name": "Senthil Kumar",
+        "relation": "Parent of a Class VI student",
+        "years": "4 years with Rightway"
+      },
+      {
+        "quote": "When my daughter had a fever at school, the nurse called me within minutes and kept her comfortable until I came. That care matters.",
+        "name": "Jasmine Begum",
+        "relation": "Parent of a UKG student",
+        "years": "2 years with Rightway"
+      },
+      {
+        "quote": "The teachers gave extra classes before the board exam without being asked. My son scored 92% in SSLC.",
+        "name": "Meenakshi Sundaram",
+        "relation": "Parent of a 2026 SSLC graduate",
+        "years": "10 years with Rightway"
+      }
+    ],
+    "teachers": [
+      {
+        "name": "Mrs. S. Rizwana Parveen",
+        "role": "Kindergarten Coordinator",
+        "subject": "Early Years",
+        "years": "14 years at Rightway",
+        "quote": "A child who feels safe will learn anything. My first job each morning is a smile."
+      },
+      {
+        "name": "Mr. K. Senthilnathan",
+        "role": "Head of Mathematics",
+        "subject": "Mathematics, Classes VIII – X",
+        "years": "11 years at Rightway",
+        "quote": "No student is weak in maths. Some just haven't met the right example yet."
+      },
+      {
+        "name": "Moulavi A. Mohamed Ismail",
+        "role": "Islamic Studies Teacher",
+        "subject": "Arabic & Islamic Studies",
+        "years": "9 years at Rightway",
+        "quote": "I teach children that good character is the best way to show their faith."
+      },
+      {
+        "name": "Ms. R. Lakshmi Priya",
+        "role": "Science Teacher & Expo Mentor",
+        "subject": "Science, Classes VI – IX",
+        "years": "7 years at Rightway",
+        "quote": "The best question in my lab is 'What if we try it another way?'"
+      }
+    ]
+  },
+
+  "events": {
+    "items": [
+      {
+        "date": "2026-11-14",
+        "title": "Children's Day Celebration",
+        "text": "Teachers take the stage for a surprise show, followed by games and a special lunch for every child.",
+        "category": "Celebration",
+        "location": "School Courtyard"
+      },
+      {
+        "date": "2026-11-21",
+        "title": "Parent–Teacher Meeting, Term 2",
+        "text": "Meet class teachers, see your child's notebooks and talk through progress. Slots from 9:30 AM to 1:00 PM.",
+        "category": "Academics",
+        "location": "Respective classrooms"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Annual Sports Meet",
+        "text": "March past, track events and Silambam and Karate displays. Parents are warmly invited.",
+        "category": "Sports",
+        "location": "School Ground, Avaniyapuram"
+      },
+      {
+        "date": "2026-12-12",
+        "endDate": "2026-12-13",
+        "title": "Admissions Open House 2027–28",
+        "text": "Tour the campus, visit classrooms and meet the Principal. Walk in between 10:00 AM and 1:00 PM.",
+        "category": "Admissions",
+        "location": "Main Office & Campus"
+      },
+      {
+        "date": "2027-01-09",
+        "title": "Science & Innovation Expo",
+        "text": "Over 80 student models, from solar farms to robot cars. Open to parents and neighbouring schools.",
+        "category": "Academics",
+        "location": "Science Block & Main Hall"
+      },
+      {
+        "date": "2027-01-30",
+        "title": "Annual Day: 'Roots & Wings'",
+        "text": "An evening of Tamil, English and Arabic performances, prize giving and our Class X farewell.",
+        "category": "Celebration",
+        "location": "Rightway Main Stage"
+      }
+    ]
+  },
+
+  "admissions": {
+    "headline": "Joining Rightway is simple.",
+    "intro": "We keep admissions personal. Visit us, meet our teachers and let your child spend a little time in class. We'll guide you through every step.",
+    "open": "Admissions open for 2027–28 · LKG to Class IX",
+    "steps": [
+      { "title": "Send an enquiry", "text": "Call, WhatsApp or fill in the form. Our office replies within one working day." },
+      { "title": "Visit the campus", "text": "Tour classrooms, labs and the play area, and meet the Principal. Fee details are shared during the campus visit." },
+      { "title": "Friendly interaction", "text": "A relaxed chat with your child to understand them. For Class II and above, a short reading and maths check." },
+      { "title": "Confirm the seat", "text": "Submit the documents and the admission form. We'll share the uniform, book list and start date." }
+    ],
+    "documents": [
+      "Child's birth certificate",
+      "Aadhaar card of the child and both parents",
+      "Four recent passport-size photos of the child",
+      "Transfer certificate from the previous school (Class I and above)",
+      "Previous year's report card and EMIS number",
+      "Community certificate and address proof"
+    ],
+    "ageGuide": [
+      { "class": "LKG", "ageRange": "3½ – 4½ years", "note": "Indicative age as on 31 July 2027. Toilet-trained and ready for a short separation from parents." },
+      { "class": "UKG", "ageRange": "4½ – 5½ years", "note": "Indicative age as on 31 July 2027. A short, play-based interaction with the teacher." },
+      { "class": "Class I", "ageRange": "5½ – 6½ years", "note": "Indicative age as on 31 July 2027. Final placement follows State Board age norms." }
+    ],
+    "faqs": [
+      {
+        "q": "Do you provide school transport?",
+        "a": "Yes. GPS-tracked buses cover Avaniyapuram and nearby areas, each with a driver and a female attendant. Routes are shared at the campus visit."
+      },
+      {
+        "q": "What are the school timings?",
+        "a": "School runs from 8:50 AM to 4:10 PM, Monday to Friday, with clubs included in the day. Selected Saturdays are used for events and sports."
+      },
+      {
+        "q": "What is the uniform?",
+        "a": "A navy and white uniform with the school tie, plus a separate sports uniform for club days. Girls may wear a white headscarf. Uniforms are available through the school."
+      },
+      {
+        "q": "Is Islamic Studies compulsory for all students?",
+        "a": "Islamic Studies is taught to Muslim students. Students of other faiths attend Moral Values classes in the same period. All children are respected equally."
+      },
+      {
+        "q": "Which languages are taught?",
+        "a": "English is the medium of instruction. Tamil is taught from LKG, and Arabic is offered from Class I."
+      },
+      {
+        "q": "How do you keep children safe?",
+        "a": "CCTV covers corridors and entry points, the gate is staffed all day, and visitors sign in. Younger children are handed over only to registered guardians."
+      },
+      {
+        "q": "What about lunch?",
+        "a": "Children bring a home-cooked lunch and eat in class with their teacher. We encourage healthy food and no junk snacks."
+      },
+      {
+        "q": "Are after-school activities extra?",
+        "a": "Clubs run from 3:20 PM within school hours, so every child can join. Silambam, Karate, Gymnastics, Arts, Badminton and Volleyball are on offer."
+      }
+    ]
+  },
+
+  "close": {
+    "headline": "Come see a morning at Rightway.",
+    "subline": "Walk the corridors, meet our teachers and watch an assembly. Most families know within ten minutes that this is the place.",
+    "cta": "Book a campus visit"
+  },
+
+  "notice": {
+    "text": "Preview build — names, results, testimonials and events shown are sample content for design review."
+  },
+
+  "ta": {
+    "heroHeadline": "ஒவ்வொரு காலையும் ஒரு சரியான தொடக்கம்.",
+    "heroSubline": "அறிவை வளர்ப்போம். நற்பண்புகளைப் பேணுவோம். எதிர்காலத்தை வடிவமைப்போம்.",
+    "aboutHeadline": "பெரிய மனம் கொண்ட நம் ஊர்ப் பள்ளி.",
+    "academicsHeadline": "நான்கு நிலைகள், ஒரே சீரான வளர்ச்சி.",
+    "dayHeadline": "ரைட்வேயில் ஒரு நாள்",
+    "valuesHeadline": "வீட்டுக்கும் கொண்டு செல்லும் நற்பண்புகள்.",
+    "facilitiesHeadline": "சிகரம்: ஆற்றலுக்கு ஒரு திசை.",
+    "achievementsHeadline": "ஒன்றாக ஈட்டிய பெருமைமிகு தருணங்கள்.",
+    "voicesHeadline": "அவர்களின் வார்த்தைகளில்",
+    "eventsHeadline": "வரவிருக்கும் நிகழ்வுகள்",
+    "admissionsHeadline": "ரைட்வேயில் சேர்வது எளிது.",
+    "closeHeadline": "ரைட்வேயின் ஒரு காலைப் பொழுதைக் காண வாருங்கள்.",
+    "nav": {
+      "home": "முகப்பு",
+      "about": "எங்களைப் பற்றி",
+      "academics": "கல்வி",
+      "life": "பள்ளி வாழ்க்கை",
+      "achievements": "சாதனைகள்",
+      "admissions": "சேர்க்கை"
+    }
+  }
+}
